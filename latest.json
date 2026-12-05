@@ -1,10 +1,10 @@
 {
-  "code": 582,
+  "code": 587,
   "name": "5.0",
-  "what": "Торренты: кэш на диске - раздача качается впрок быстрее фильма, перемотка в пределах кэша не качает заново. Включён сразу, 4 ГБ; размер, носитель и «выкл» - «Источники» → «Торренты» → «Кэш торрентов».\nТорренты: когда запас набран, в плеере вместо скорости написано «кэш полон».\nНастройки торрентов: запас, кэш и качество выбираются кнопками, а не перебором по кругу.",
-  "what_en": "Torrents: disk cache - the torrent downloads ahead faster than the movie plays, and seeking within the cache doesn't download again. On by default, 4 GB; size, storage and Off - Sources → Torrents → Torrent cache.\nTorrents: once the buffer is filled, the player shows “cache full” instead of the speed.\nTorrent settings: buffer, cache and quality are picked with buttons instead of cycling.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-582/filmmov.apk",
-  "sha256": "663ff2c968040d87730a6ef0452b735577b0ff73e0f9380ce8cca12d3523e4ef",
+  "what": "«Резерв»: копии фильма из ВК - все, что нашлись, а не шесть, в том числе 1440p; у каждой виден размер файла, при одинаковом качестве выше та, что больше.\nТорренты: «Запас фильма» теперь «Кэш торрентов в RAM», а «Кэш торрентов» - «Кэш торрентов на диске».\nТелевизор, «Настройки»: без стрелок «›» справа - пультом они всё равно не нажимались.",
+  "what_en": "Torrents: “Movie buffer” is now “Torrent cache in RAM”, and “Torrent cache” is now “Torrent cache on disk”.\nTV, Settings: no more “›” arrows on the right - they couldn't be pressed with the remote anyway.",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-587/filmmov.apk",
+  "sha256": "2e263721c7af51c82724f81191239255bd60dc1705f26afc352b34fd8df4cde7",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -18,7 +18,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1796430643,
-  "signed": "{\"code\":582,\"name\":\"5.0\",\"what\":\"Торренты: кэш на диске - раздача качается впрок быстрее фильма, перемотка в пределах кэша не качает заново. Включён сразу, 4 ГБ; размер, носитель и «выкл» - «Источники» → «Торренты» → «Кэш торрентов».\\nТорренты: когда запас набран, в плеере вместо скорости написано «кэш полон».\\nНастройки торрентов: запас, кэш и качество выбираются кнопками, а не перебором по кругу.\",\"what_en\":\"Torrents: disk cache - the torrent downloads ahead faster than the movie plays, and seeking within the cache doesn't download again. On by default, 4 GB; size, storage and Off - Sources → Torrents → Torrent cache.\\nTorrents: once the buffer is filled, the player shows “cache full” instead of the speed.\\nTorrent settings: buffer, cache and quality are picked with buttons instead of cycling.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-582/filmmov.apk\",\"sha256\":\"663ff2c968040d87730a6ef0452b735577b0ff73e0f9380ce8cca12d3523e4ef\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb-proxy.demojameson.de5.net https://tmdb.dexsper.ru\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1796430643}",
-  "sig": "MEUCIQDUD6lExya9QPBHXjb21g4lYrqbf1zzO0GNdPYFr6cvpAIgV2ugE3gUEAJoefst2OuzAjsuwed79G0Fsjr/WHF5KE0="
+  "at": 1796515001,
+  "signed": "{\"code\":587,\"name\":\"5.0\",\"what\":\"«Резерв»: копии фильма из ВК - все, что нашлись, а не шесть, в том числе 1440p; у каждой виден размер файла, при одинаковом качестве выше та, что больше.\\nТорренты: «Запас фильма» теперь «Кэш торрентов в RAM», а «Кэш торрентов» - «Кэш торрентов на диске».\\nТелевизор, «Настройки»: без стрелок «›» справа - пультом они всё равно не нажимались.\",\"what_en\":\"Torrents: “Movie buffer” is now “Torrent cache in RAM”, and “Torrent cache” is now “Torrent cache on disk”.\\nTV, Settings: no more “›” arrows on the right - they couldn't be pressed with the remote anyway.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-587/filmmov.apk\",\"sha256\":\"2e263721c7af51c82724f81191239255bd60dc1705f26afc352b34fd8df4cde7\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb-proxy.demojameson.de5.net https://tmdb.dexsper.ru\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1796515001}",
+  "sig": "MEUCIQDnTnsoXaQvQY+Eo+5Mxv/7hdtgTqrwS7myny+YddS3MAIgSjH9V30SL25N47zsGNB7u9Gm3zaJ3+oWxqeIfM0Vts8="
 }
