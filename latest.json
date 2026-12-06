@@ -1,10 +1,10 @@
 {
-  "code": 587,
+  "code": 589,
   "name": "5.0",
-  "what": "«Резерв»: копии фильма из ВК - все, что нашлись, а не шесть, в том числе 1440p; у каждой виден размер файла, при одинаковом качестве выше та, что больше.\nТорренты: «Запас фильма» теперь «Кэш торрентов в RAM», а «Кэш торрентов» - «Кэш торрентов на диске».\nТелевизор, «Настройки»: без стрелок «›» справа - пультом они всё равно не нажимались.",
-  "what_en": "Torrents: “Movie buffer” is now “Torrent cache in RAM”, and “Torrent cache” is now “Torrent cache on disk”.\nTV, Settings: no more “›” arrows on the right - they couldn't be pressed with the remote anyway.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-587/filmmov.apk",
-  "sha256": "2e263721c7af51c82724f81191239255bd60dc1705f26afc352b34fd8df4cde7",
+  "what": "«Резерв»: у фильма, который недавно смотрели с копии из интернета, окно «Смотреть» показывает свежий список копий, а не прежний.",
+  "what_en": "Small fixes.",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-589/filmmov.apk",
+  "sha256": "f544a1aa8084e1affb76517063b1bc005fd36ebdabbdce947678880dbcc6ac76",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -18,7 +18,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1796515001,
-  "signed": "{\"code\":587,\"name\":\"5.0\",\"what\":\"«Резерв»: копии фильма из ВК - все, что нашлись, а не шесть, в том числе 1440p; у каждой виден размер файла, при одинаковом качестве выше та, что больше.\\nТорренты: «Запас фильма» теперь «Кэш торрентов в RAM», а «Кэш торрентов» - «Кэш торрентов на диске».\\nТелевизор, «Настройки»: без стрелок «›» справа - пультом они всё равно не нажимались.\",\"what_en\":\"Torrents: “Movie buffer” is now “Torrent cache in RAM”, and “Torrent cache” is now “Torrent cache on disk”.\\nTV, Settings: no more “›” arrows on the right - they couldn't be pressed with the remote anyway.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-587/filmmov.apk\",\"sha256\":\"2e263721c7af51c82724f81191239255bd60dc1705f26afc352b34fd8df4cde7\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb-proxy.demojameson.de5.net https://tmdb.dexsper.ru\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1796515001}",
-  "sig": "MEUCIQDnTnsoXaQvQY+Eo+5Mxv/7hdtgTqrwS7myny+YddS3MAIgSjH9V30SL25N47zsGNB7u9Gm3zaJ3+oWxqeIfM0Vts8="
+  "at": 1796518956,
+  "signed": "{\"code\":589,\"name\":\"5.0\",\"what\":\"«Резерв»: у фильма, который недавно смотрели с копии из интернета, окно «Смотреть» показывает свежий список копий, а не прежний.\",\"what_en\":\"Small fixes.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-589/filmmov.apk\",\"sha256\":\"f544a1aa8084e1affb76517063b1bc005fd36ebdabbdce947678880dbcc6ac76\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb-proxy.demojameson.de5.net https://tmdb.dexsper.ru\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1796518956}",
+  "sig": "MEQCID3tQcPSDmPrHx0u3JbKxjrxc4Vrts/dR0p0oq4TR3CrAiBHHUaNwPVhVp+n4XEzUNadCRVfQm6pwJUze/eWw26JbA=="
 }
