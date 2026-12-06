@@ -1,10 +1,10 @@
 {
-  "code": 589,
+  "code": 598,
   "name": "5.0",
-  "what": "«Резерв»: у фильма, который недавно смотрели с копии из интернета, окно «Смотреть» показывает свежий список копий, а не прежний.",
-  "what_en": "Small fixes.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-589/filmmov.apk",
-  "sha256": "f544a1aa8084e1affb76517063b1bc005fd36ebdabbdce947678880dbcc6ac76",
+  "what": "Списки на сайтах: если страница не загрузилась, приложение повторит само - раньше список молча останавливался.\nТелевизор: списки на сайтах подгружаются дальше и при прокрутке аэромышью.\n«Сайты» открываются на том разделе, где вы их оставили, - и после перезапуска. У каждого сайта свой раздел.\nrutracker: вход ждёт проверку Cloudflare до минуты; не прошла - кнопка «Пройти проверку» откроет её на экране.\nТорренты: кэш на диске больше не уменьшается у следующей серии и после смены качества.",
+  "what_en": "Site lists: if a page fails to load, the app retries on its own - before, the list just stopped.\nTV: site lists keep loading when you scroll with an air mouse.\nSites open on the section where you left them - also after a restart. Each site remembers its own.\nrutracker: sign-in waits up to a minute for the Cloudflare check; if it doesn't pass, “Pass the check” opens it on screen.\nTorrents: the disk cache no longer shrinks for the next episode or after a quality change.",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-598/filmmov.apk",
+  "sha256": "a2c8676331ccb7ab893265fdfcfe1c3de3cefe3c7a5d59bc86679a17abfb035a",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -18,7 +18,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1796518956,
-  "signed": "{\"code\":589,\"name\":\"5.0\",\"what\":\"«Резерв»: у фильма, который недавно смотрели с копии из интернета, окно «Смотреть» показывает свежий список копий, а не прежний.\",\"what_en\":\"Small fixes.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-589/filmmov.apk\",\"sha256\":\"f544a1aa8084e1affb76517063b1bc005fd36ebdabbdce947678880dbcc6ac76\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb-proxy.demojameson.de5.net https://tmdb.dexsper.ru\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1796518956}",
-  "sig": "MEQCID3tQcPSDmPrHx0u3JbKxjrxc4Vrts/dR0p0oq4TR3CrAiBHHUaNwPVhVp+n4XEzUNadCRVfQm6pwJUze/eWw26JbA=="
+  "at": 1796581435,
+  "signed": "{\"code\":598,\"name\":\"5.0\",\"what\":\"Списки на сайтах: если страница не загрузилась, приложение повторит само - раньше список молча останавливался.\\nТелевизор: списки на сайтах подгружаются дальше и при прокрутке аэромышью.\\n«Сайты» открываются на том разделе, где вы их оставили, - и после перезапуска. У каждого сайта свой раздел.\\nrutracker: вход ждёт проверку Cloudflare до минуты; не прошла - кнопка «Пройти проверку» откроет её на экране.\\nТорренты: кэш на диске больше не уменьшается у следующей серии и после смены качества.\",\"what_en\":\"Site lists: if a page fails to load, the app retries on its own - before, the list just stopped.\\nTV: site lists keep loading when you scroll with an air mouse.\\nSites open on the section where you left them - also after a restart. Each site remembers its own.\\nrutracker: sign-in waits up to a minute for the Cloudflare check; if it doesn't pass, “Pass the check” opens it on screen.\\nTorrents: the disk cache no longer shrinks for the next episode or after a quality change.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-598/filmmov.apk\",\"sha256\":\"a2c8676331ccb7ab893265fdfcfe1c3de3cefe3c7a5d59bc86679a17abfb035a\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb-proxy.demojameson.de5.net https://tmdb.dexsper.ru\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1796581435}",
+  "sig": "MEYCIQCIuLuXI+0XXy5m7i81bqQF7MLJDi055v++4bSjErP3SgIhANQzHPNczKfKpa9pcysfiufKYQ64iAjqjCIlW1dR5JRc"
 }
