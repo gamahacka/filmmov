@@ -1,10 +1,10 @@
 {
-  "code": 606,
+  "code": 607,
   "name": "5.0",
   "what": "Киновод: кино снова включается. С 11 декабря сайт перестал отдавать приложению плеер и видео - починено.\nКиновод: если сайт откажет приложению, оно скажет об этом сразу и предложит другие сайты - раньше ждало и писало «сайт не ответил вовремя».\nКиновод со своим адресом: личные адреса сайт по-прежнему закрывает, если видит приложение, - эта починка от этого не защищает. Личный адрес надёжнее смотреть в браузере.",
   "what_en": "Kinovod: movies play again. Since Dec 11 the site stopped giving the app its player and video - fixed.\nKinovod: if the site refuses the app, the app says so right away and offers other sites - before, it waited and said “the site didn't respond in time”.\nKinovod with your own address: the site still closes personal addresses when it sees an app - this fix doesn't protect from that. A personal address is safer in a browser.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-606/filmmov.apk",
-  "sha256": "7011f491c0e6df22dee0499eac7ab33075958de580040545fca5b265e61d8013",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-607/filmmov.apk",
+  "sha256": "2405079df54af4b4c9350f6fa80268a1e4cd9376f56a4bed38a0ac13b57280ff",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -18,7 +18,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1797071404,
-  "signed": "{\"code\":606,\"name\":\"5.0\",\"what\":\"Киновод: кино снова включается. С 11 декабря сайт перестал отдавать приложению плеер и видео - починено.\\nКиновод: если сайт откажет приложению, оно скажет об этом сразу и предложит другие сайты - раньше ждало и писало «сайт не ответил вовремя».\\nКиновод со своим адресом: личные адреса сайт по-прежнему закрывает, если видит приложение, - эта починка от этого не защищает. Личный адрес надёжнее смотреть в браузере.\",\"what_en\":\"Kinovod: movies play again. Since Dec 11 the site stopped giving the app its player and video - fixed.\\nKinovod: if the site refuses the app, the app says so right away and offers other sites - before, it waited and said “the site didn't respond in time”.\\nKinovod with your own address: the site still closes personal addresses when it sees an app - this fix doesn't protect from that. A personal address is safer in a browser.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-606/filmmov.apk\",\"sha256\":\"7011f491c0e6df22dee0499eac7ab33075958de580040545fca5b265e61d8013\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1797071404}",
-  "sig": "MEUCIAwf+xHArbhZtYtJRTY3agesuDiANWciJc6xN4m5rJh2AiEAgax3Uzh01BKqfS0S4NfQmOtjQoDtS+v6sVIrazVpKns="
+  "at": 1797112298,
+  "signed": "{\"code\":607,\"name\":\"5.0\",\"what\":\"Киновод: кино снова включается. С 11 декабря сайт перестал отдавать приложению плеер и видео - починено.\\nКиновод: если сайт откажет приложению, оно скажет об этом сразу и предложит другие сайты - раньше ждало и писало «сайт не ответил вовремя».\\nКиновод со своим адресом: личные адреса сайт по-прежнему закрывает, если видит приложение, - эта починка от этого не защищает. Личный адрес надёжнее смотреть в браузере.\",\"what_en\":\"Kinovod: movies play again. Since Dec 11 the site stopped giving the app its player and video - fixed.\\nKinovod: if the site refuses the app, the app says so right away and offers other sites - before, it waited and said “the site didn't respond in time”.\\nKinovod with your own address: the site still closes personal addresses when it sees an app - this fix doesn't protect from that. A personal address is safer in a browser.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-607/filmmov.apk\",\"sha256\":\"2405079df54af4b4c9350f6fa80268a1e4cd9376f56a4bed38a0ac13b57280ff\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1797112298}",
+  "sig": "MEYCIQC45jr+Lv0Y7uEuVGi4UrCjbNe+aGfyU7BgO8I7XFtdFAIhAO9Rsr6uJBTTx2TyHOEW0WEnesD3LjihPgGVL2HzZiGE"
 }
