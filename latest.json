@@ -1,10 +1,10 @@
 {
-  "code": 614,
+  "code": 617,
   "name": "5.0",
-  "what": "Плеер: фильм теперь виден в шторке и на экране блокировки телефона - пауза, перемотка, серии; работают кнопки наушников. На Google TV - карточка «Сейчас играет».\nПлеер: если сайт отдаёт кино медленнее, чем нужно, приложение само находит быстрый сервер и переходит на него без остановки картинки - раньше каждый переход был стоп-кадром на 5-8 секунд. Пока у Киновода.\nКиновод: мелкие поломки после изменений на сайте теперь чинятся без новой версии приложения.",
-  "what_en": "Player: the movie now shows in the notification shade and on the phone lock screen - pause, seek, episodes; headset buttons work. On Google TV - a “Now playing” card.\nPlayer: when a site serves the movie slower than needed, the app finds a faster server and switches to it without freezing the picture - before, every switch was a 5-8 second freeze. Kinovod only for now.\nKinovod: small breakages after site changes are now fixed without a new app version.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-614/filmmov.apk",
-  "sha256": "01256117a05dad956fb7c4db5df8527d3e91109a5438effcfcbea97bb38c4921",
+  "what": "Исправление ошибок и мелкие улучшения.",
+  "what_en": "Bug fixes and minor improvements.",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-617/filmmov.apk",
+  "sha256": "472165a88076ce028ba340f4b02bcbf001295502a3024c60920fc00892d7a08b",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -19,7 +19,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1797365567,
-  "signed": "{\"code\":614,\"name\":\"5.0\",\"what\":\"Плеер: фильм теперь виден в шторке и на экране блокировки телефона - пауза, перемотка, серии; работают кнопки наушников. На Google TV - карточка «Сейчас играет».\\nПлеер: если сайт отдаёт кино медленнее, чем нужно, приложение само находит быстрый сервер и переходит на него без остановки картинки - раньше каждый переход был стоп-кадром на 5-8 секунд. Пока у Киновода.\\nКиновод: мелкие поломки после изменений на сайте теперь чинятся без новой версии приложения.\",\"what_en\":\"Player: the movie now shows in the notification shade and on the phone lock screen - pause, seek, episodes; headset buttons work. On Google TV - a “Now playing” card.\\nPlayer: when a site serves the movie slower than needed, the app finds a faster server and switches to it without freezing the picture - before, every switch was a 5-8 second freeze. Kinovod only for now.\\nKinovod: small breakages after site changes are now fixed without a new app version.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-614/filmmov.apk\",\"sha256\":\"01256117a05dad956fb7c4db5df8527d3e91109a5438effcfcbea97bb38c4921\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1797365567}",
-  "sig": "MEQCIGCnXweku778Y+hOcGyogoDeQIUysaiGeVbv+MMZ6LutAiA8nrj0Z1Fm8vdViBFyQbUzN2fzPdsTswKxSRvlru/dnw=="
+  "at": 1797375855,
+  "signed": "{\"code\":617,\"name\":\"5.0\",\"what\":\"Исправление ошибок и мелкие улучшения.\",\"what_en\":\"Bug fixes and minor improvements.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-617/filmmov.apk\",\"sha256\":\"472165a88076ce028ba340f4b02bcbf001295502a3024c60920fc00892d7a08b\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1797375855}",
+  "sig": "MEQCIArpJZmDyLvwKbekIwJvrIAx3WZ/SvA4zsjpM/ArWyqgAiAVcw/uU+XZwlB2owzH6EG9J5f0dNWc82da6x2XQzZ49A=="
 }
