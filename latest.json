@@ -1,10 +1,10 @@
 {
-  "code": 620,
+  "code": 623,
   "name": "5.0",
   "what": "Исправление ошибок и мелкие улучшения.",
   "what_en": "Bug fixes and minor improvements.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-620/filmmov.apk",
-  "sha256": "7ff0a34725b1e4aead4ab7bef0e1f57dc257baa4da5e919d9e1fd3a72730fc81",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-623/filmmov.apk",
+  "sha256": "d1f91c56f55df611d8458fb9684ab3a284fb7f7ee18bc31ef7688824bd3fb538",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -19,7 +19,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1797418842,
-  "signed": "{\"code\":620,\"name\":\"5.0\",\"what\":\"Исправление ошибок и мелкие улучшения.\",\"what_en\":\"Bug fixes and minor improvements.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-620/filmmov.apk\",\"sha256\":\"7ff0a34725b1e4aead4ab7bef0e1f57dc257baa4da5e919d9e1fd3a72730fc81\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1797418842}",
-  "sig": "MEUCIQDG35YtIIlTykDpV6WpotrY22gKGlsgNhIDKYQa2VV6MAIgB7QOEJVRut+RQjaP/CZhHXUVfe6wSgXUt2DOYU4yhl0="
+  "at": 1797500205,
+  "signed": "{\"code\":623,\"name\":\"5.0\",\"what\":\"Исправление ошибок и мелкие улучшения.\",\"what_en\":\"Bug fixes and minor improvements.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-623/filmmov.apk\",\"sha256\":\"d1f91c56f55df611d8458fb9684ab3a284fb7f7ee18bc31ef7688824bd3fb538\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1797500205}",
+  "sig": "MEQCIHe9zxqacb4XmFIshTeAJZwupB7zNl1h+XUlfpEi8LRFAiB3S2MWtThkBo7bebNPNgmpq+OUGaaeNGN4tfQShNxvAg=="
 }
