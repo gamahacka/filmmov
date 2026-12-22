@@ -1,10 +1,10 @@
 {
-  "code": 628,
+  "code": 635,
   "name": "5.0",
-  "what": "Исправление ошибок и мелкие улучшения.",
-  "what_en": "Bug fixes and minor improvements.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-628/filmmov.apk",
-  "sha256": "d6e5ab9065588d6d80ec1c37e8ae270dd16a99d8c3cfe32b2cfbdeeec6dc352f",
+  "what": "Плеер на ТВ: при удержании стрелки фильм больше не улетает в конец, внизу видна полоса со временем.\nПлеер: часы поверх фильма - включаются в «Настройки → Плеер».\nСерии: удержите ОК или палец на серии или сезоне - отметится просмотренной, ещё раз - отметка снимется.\n«Новая серия» теперь загорается и у «Резерва», Movy и торрентов.\n«Скачать»: качаются все озвучки, а если сайт отказал - приложение сразу об этом скажет.\n«Сайты» на ТВ: меню слева само не открывается, порядок меняется кнопкой над постерами.\nКопии фильмов из интернета находятся быстрее.",
+  "what_en": "Player on TV: holding an arrow no longer throws the movie to the end; a progress bar with the time shows at the bottom.\nPlayer: a clock over the movie - turn it on in “Settings → Player”.\nEpisodes: hold OK or your finger on an episode or season to mark it watched, hold again to unmark.\n“New episode” now also lights up for Reserve, Movy and torrents.\n“Download”: every dub can be downloaded, and if the site refuses, the app says so right away.\n“Sites” on TV: the left menu no longer opens by itself; change the order with the button above the posters.\nMovie copies from the internet are found faster.",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-635/filmmov.apk",
+  "sha256": "54a63b92457a5c62192fabf5ce825b98fb47b262e2df977d16b6101f6b2d1618",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -19,7 +19,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1797832337,
-  "signed": "{\"code\":628,\"name\":\"5.0\",\"what\":\"Исправление ошибок и мелкие улучшения.\",\"what_en\":\"Bug fixes and minor improvements.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-628/filmmov.apk\",\"sha256\":\"d6e5ab9065588d6d80ec1c37e8ae270dd16a99d8c3cfe32b2cfbdeeec6dc352f\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1797832337}",
-  "sig": "MEUCIGgxs15/UY6vBmMI/yAFTA2OutP9jnSE1Jr6dtdHsMNZAiEA1F/kVB2LtLx8LWFND9BZFlFxB734KP0iZOFKhRQd3r8="
+  "at": 1797948941,
+  "signed": "{\"code\":635,\"name\":\"5.0\",\"what\":\"Плеер на ТВ: при удержании стрелки фильм больше не улетает в конец, внизу видна полоса со временем.\\nПлеер: часы поверх фильма - включаются в «Настройки → Плеер».\\nСерии: удержите ОК или палец на серии или сезоне - отметится просмотренной, ещё раз - отметка снимется.\\n«Новая серия» теперь загорается и у «Резерва», Movy и торрентов.\\n«Скачать»: качаются все озвучки, а если сайт отказал - приложение сразу об этом скажет.\\n«Сайты» на ТВ: меню слева само не открывается, порядок меняется кнопкой над постерами.\\nКопии фильмов из интернета находятся быстрее.\",\"what_en\":\"Player on TV: holding an arrow no longer throws the movie to the end; a progress bar with the time shows at the bottom.\\nPlayer: a clock over the movie - turn it on in “Settings → Player”.\\nEpisodes: hold OK or your finger on an episode or season to mark it watched, hold again to unmark.\\n“New episode” now also lights up for Reserve, Movy and torrents.\\n“Download”: every dub can be downloaded, and if the site refuses, the app says so right away.\\n“Sites” on TV: the left menu no longer opens by itself; change the order with the button above the posters.\\nMovie copies from the internet are found faster.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-635/filmmov.apk\",\"sha256\":\"54a63b92457a5c62192fabf5ce825b98fb47b262e2df977d16b6101f6b2d1618\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1797948941}",
+  "sig": "MEQCIHlxnzPr+B7tyIIR/IXDAQK/CGn3UniL4s6hbcrCJEqhAiB9kZVVJfdNJEMQNFvwkRllKhtjC564PWLayy4Oy6o90g=="
 }
