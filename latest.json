@@ -1,10 +1,10 @@
 {
-  "code": 636,
+  "code": 651,
   "name": "5.0",
-  "what": "Исправление ошибок.",
-  "what_en": "Bug fixes.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-636/filmmov.apk",
-  "sha256": "d2759d8662c94ea8d17c9687d0cf4af7a9cca5602d8ba40d06ad86a75b253118",
+  "what": "Новый раздел «Фон»: камин, дождь, природа, космос и прохождения игр - с повтором и таймером. С завода выключен, включается в «Настройки → Источники → Раздел «Фон»».\nПриложение и карточки фильмов открываются быстрее.\nПлеер: под названием виден год.\nПлеер: фильм, свёрнутый во время загрузки, больше не играет поверх других приложений.\n«Продолжить»: если Киновод перезалил фильм, приложение само найдёт его новую страницу.\nТелефон: при листании нижнее меню прячется.\nИсправление ошибок.",
+  "what_en": "New “Background” section: fireplace, rain, nature, space and game playthroughs - with repeat and a timer. Off by default; turn it on in “Settings → Sources → “Background” section”.\nThe app and movie pages open faster.\nPlayer: the year shows under the title.\nPlayer: a movie minimized while loading no longer plays over other apps.\n“Continue”: if Kinovod re-uploaded a movie, the app finds its new page by itself.\nPhone: the bottom menu hides while you scroll.\nBug fixes.",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-651/filmmov.apk",
+  "sha256": "d390339cacd425c25cb1810a287f489ce0792fc2386942cd38b1c85ba6ef7122",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -19,7 +19,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1797979754,
-  "signed": "{\"code\":636,\"name\":\"5.0\",\"what\":\"Исправление ошибок.\",\"what_en\":\"Bug fixes.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-636/filmmov.apk\",\"sha256\":\"d2759d8662c94ea8d17c9687d0cf4af7a9cca5602d8ba40d06ad86a75b253118\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1797979754}",
-  "sig": "MEYCIQDXr8oRCGn47FLO8Nyry8/yl2zYP3X9tDHyUmpDVEIl0AIhALa6NwOwDM0sg96HfL4MUtfarjgGSRUC/iw4rr047yeG"
+  "at": 1798118287,
+  "signed": "{\"code\":651,\"name\":\"5.0\",\"what\":\"Новый раздел «Фон»: камин, дождь, природа, космос и прохождения игр - с повтором и таймером. С завода выключен, включается в «Настройки → Источники → Раздел «Фон»».\\nПриложение и карточки фильмов открываются быстрее.\\nПлеер: под названием виден год.\\nПлеер: фильм, свёрнутый во время загрузки, больше не играет поверх других приложений.\\n«Продолжить»: если Киновод перезалил фильм, приложение само найдёт его новую страницу.\\nТелефон: при листании нижнее меню прячется.\\nИсправление ошибок.\",\"what_en\":\"New “Background” section: fireplace, rain, nature, space and game playthroughs - with repeat and a timer. Off by default; turn it on in “Settings → Sources → “Background” section”.\\nThe app and movie pages open faster.\\nPlayer: the year shows under the title.\\nPlayer: a movie minimized while loading no longer plays over other apps.\\n“Continue”: if Kinovod re-uploaded a movie, the app finds its new page by itself.\\nPhone: the bottom menu hides while you scroll.\\nBug fixes.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-651/filmmov.apk\",\"sha256\":\"d390339cacd425c25cb1810a287f489ce0792fc2386942cd38b1c85ba6ef7122\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1798118287}",
+  "sig": "MEUCIG4HttH6oLb76leLLfTGqXCOMpdhC1R7uOTZnfBDoAiFAiEA8nPv9SUl9PZL5dzBfa9x5kMCxZ7SlNBSNOLg7wffGBg="
 }
