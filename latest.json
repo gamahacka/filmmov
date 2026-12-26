@@ -1,10 +1,10 @@
 {
-  "code": 653,
+  "code": 662,
   "name": "5.0",
-  "what": "«Продолжить»: если на телевизоре и телефоне у Киновода стоят разные адреса, больше не включается чужой фильм.\nИсправление ошибок.",
-  "what_en": "“Continue”: if the TV and the phone use different Kinovod addresses, a wrong movie no longer starts.\nBug fixes.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-653/filmmov.apk",
-  "sha256": "7db020a630159fdebd9c007442e4b3f84a5bb677f64bd19f7a0044d02139b6f2",
+  "what": "«Скачать» у сериалов: можно отметить несколько серий, весь сезон или все сезоны - скачаются по очереди.\n«Сохранённое»: сериал убирается целиком за один раз, а «Стереть всё» убирает и то, что ещё качается.\nКиновод: закачка больше не останавливается со словами «Сайт не отдал плейлист».\nПлеер: автоматический переход к следующей серии можно выключить - «Настройки → Плеер → Следующая серия сама».\nИсправление ошибок.",
+  "what_en": "“Download” for series: mark several episodes, a whole season or all seasons - they download one by one.\n“Saved”: a whole series can be removed at once, and “Erase all” also removes what is still downloading.\nKinovod: downloads no longer stop because the site didn't return a playlist.\nPlayer: automatic switching to the next episode can be turned off - “Settings → Player → Play the next episode automatically”.\nBug fixes.",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-662/filmmov.apk",
+  "sha256": "c6750fa06e228fa355663b3232dfcad35605c83cf225d59fe3c33c700fc0712d",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -19,7 +19,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1798146779,
-  "signed": "{\"code\":653,\"name\":\"5.0\",\"what\":\"«Продолжить»: если на телевизоре и телефоне у Киновода стоят разные адреса, больше не включается чужой фильм.\\nИсправление ошибок.\",\"what_en\":\"“Continue”: if the TV and the phone use different Kinovod addresses, a wrong movie no longer starts.\\nBug fixes.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-653/filmmov.apk\",\"sha256\":\"7db020a630159fdebd9c007442e4b3f84a5bb677f64bd19f7a0044d02139b6f2\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1798146779}",
-  "sig": "MEQCIH6T+FWi/QDjjXZGrB1nYmMs7oy4EWWXdhAiK47RhyLHAiBpvrOSaw0yPOZhG0B6Uozpg9ujhZOVe4091k18f6ku6A=="
+  "at": 1798298308,
+  "signed": "{\"code\":662,\"name\":\"5.0\",\"what\":\"«Скачать» у сериалов: можно отметить несколько серий, весь сезон или все сезоны - скачаются по очереди.\\n«Сохранённое»: сериал убирается целиком за один раз, а «Стереть всё» убирает и то, что ещё качается.\\nКиновод: закачка больше не останавливается со словами «Сайт не отдал плейлист».\\nПлеер: автоматический переход к следующей серии можно выключить - «Настройки → Плеер → Следующая серия сама».\\nИсправление ошибок.\",\"what_en\":\"“Download” for series: mark several episodes, a whole season or all seasons - they download one by one.\\n“Saved”: a whole series can be removed at once, and “Erase all” also removes what is still downloading.\\nKinovod: downloads no longer stop because the site didn't return a playlist.\\nPlayer: automatic switching to the next episode can be turned off - “Settings → Player → Play the next episode automatically”.\\nBug fixes.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-662/filmmov.apk\",\"sha256\":\"c6750fa06e228fa355663b3232dfcad35605c83cf225d59fe3c33c700fc0712d\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1798298308}",
+  "sig": "MEYCIQC3P5vRQT3aoA4n6RQGJXnBofvg9hXLg/yU6VhGTgG2EgIhAIO0cxm/N5+LDwgtwdoayKQ5PRsWwQ+D0wP2ct0z2P90"
 }
