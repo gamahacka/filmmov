@@ -1,10 +1,10 @@
 {
-  "code": 662,
+  "code": 663,
   "name": "5.0",
-  "what": "«Скачать» у сериалов: можно отметить несколько серий, весь сезон или все сезоны - скачаются по очереди.\n«Сохранённое»: сериал убирается целиком за один раз, а «Стереть всё» убирает и то, что ещё качается.\nКиновод: закачка больше не останавливается со словами «Сайт не отдал плейлист».\nПлеер: автоматический переход к следующей серии можно выключить - «Настройки → Плеер → Следующая серия сама».\nИсправление ошибок.",
-  "what_en": "“Download” for series: mark several episodes, a whole season or all seasons - they download one by one.\n“Saved”: a whole series can be removed at once, and “Erase all” also removes what is still downloading.\nKinovod: downloads no longer stop because the site didn't return a playlist.\nPlayer: automatic switching to the next episode can be turned off - “Settings → Player → Play the next episode automatically”.\nBug fixes.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-662/filmmov.apk",
-  "sha256": "c6750fa06e228fa355663b3232dfcad35605c83cf225d59fe3c33c700fc0712d",
+  "what": "GE.Movie: снова включаются фильмы и сериалы, которые перестали играть.",
+  "what_en": "GE.Movie: movies and series that stopped playing work again.",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-663/filmmov.apk",
+  "sha256": "7b688b5fe2206b03787b912b88b69e8cb821fb757a1034b081372d53295d1433",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -19,7 +19,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1798298308,
-  "signed": "{\"code\":662,\"name\":\"5.0\",\"what\":\"«Скачать» у сериалов: можно отметить несколько серий, весь сезон или все сезоны - скачаются по очереди.\\n«Сохранённое»: сериал убирается целиком за один раз, а «Стереть всё» убирает и то, что ещё качается.\\nКиновод: закачка больше не останавливается со словами «Сайт не отдал плейлист».\\nПлеер: автоматический переход к следующей серии можно выключить - «Настройки → Плеер → Следующая серия сама».\\nИсправление ошибок.\",\"what_en\":\"“Download” for series: mark several episodes, a whole season or all seasons - they download one by one.\\n“Saved”: a whole series can be removed at once, and “Erase all” also removes what is still downloading.\\nKinovod: downloads no longer stop because the site didn't return a playlist.\\nPlayer: automatic switching to the next episode can be turned off - “Settings → Player → Play the next episode automatically”.\\nBug fixes.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-662/filmmov.apk\",\"sha256\":\"c6750fa06e228fa355663b3232dfcad35605c83cf225d59fe3c33c700fc0712d\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1798298308}",
-  "sig": "MEYCIQC3P5vRQT3aoA4n6RQGJXnBofvg9hXLg/yU6VhGTgG2EgIhAIO0cxm/N5+LDwgtwdoayKQ5PRsWwQ+D0wP2ct0z2P90"
+  "at": 1798653375,
+  "signed": "{\"code\":663,\"name\":\"5.0\",\"what\":\"GE.Movie: снова включаются фильмы и сериалы, которые перестали играть.\",\"what_en\":\"GE.Movie: movies and series that stopped playing work again.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-663/filmmov.apk\",\"sha256\":\"7b688b5fe2206b03787b912b88b69e8cb821fb757a1034b081372d53295d1433\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1798653375}",
+  "sig": "MEQCIDRXqyHNC+5ZgtCwFTyH98HVass7HWg8h3yQFwuiOyqFAiARtTVv+3gBgZjgc/J6Tz01yfvM59LFbfi8Q2Y/xC+5Fg=="
 }
