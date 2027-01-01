@@ -1,10 +1,10 @@
 {
-  "code": 663,
+  "code": 670,
   "name": "5.0",
-  "what": "GE.Movie: снова включаются фильмы и сериалы, которые перестали играть.",
-  "what_en": "GE.Movie: movies and series that stopped playing work again.",
-  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-663/filmmov.apk",
-  "sha256": "7b688b5fe2206b03787b912b88b69e8cb821fb757a1034b081372d53295d1433",
+  "what": "Movy: вместо фильма больше не включается реклама другого сайта.\nMyKadri: снова играют фильмы с грузинской озвучкой.\nКиновод: у многих фильмов в «Качестве» появилось 1080p, у части фильмов снова загружаются субтитры.\nAndroid 7: приложение больше не падает при выходе из фильма Movy.",
+  "what_en": "Movy: an ad for another site no longer plays instead of the movie.\nMyKadri: movies with Georgian audio play again.\nKinovod: many movies now have 1080p in “Quality”, and subtitles load again for some of them.\nAndroid 7: the app no longer crashes when you leave a Movy movie.",
+  "apk": "https://github.com/gamahacka/filmmov/releases/download/v5.0-670/filmmov.apk",
+  "sha256": "c8f9e5b2463c01cd56603290f67271fa867b2616b1c50aef7d4646c975de9534",
   "hosts": {
     "kinovod": "https://kinovod.pro",
     "gemovie": "https://g.movie",
@@ -19,7 +19,7 @@
     "https://film-mov.pages.dev/latest.json",
     "https://t.me/s/filmmov_app/21"
   ],
-  "at": 1798653375,
-  "signed": "{\"code\":663,\"name\":\"5.0\",\"what\":\"GE.Movie: снова включаются фильмы и сериалы, которые перестали играть.\",\"what_en\":\"GE.Movie: movies and series that stopped playing work again.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-663/filmmov.apk\",\"sha256\":\"7b688b5fe2206b03787b912b88b69e8cb821fb757a1034b081372d53295d1433\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1798653375}",
-  "sig": "MEQCIDRXqyHNC+5ZgtCwFTyH98HVass7HWg8h3yQFwuiOyqFAiARtTVv+3gBgZjgc/J6Tz01yfvM59LFbfi8Q2Y/xC+5Fg=="
+  "at": 1798829642,
+  "signed": "{\"code\":670,\"name\":\"5.0\",\"what\":\"Movy: вместо фильма больше не включается реклама другого сайта.\\nMyKadri: снова играют фильмы с грузинской озвучкой.\\nКиновод: у многих фильмов в «Качестве» появилось 1080p, у части фильмов снова загружаются субтитры.\\nAndroid 7: приложение больше не падает при выходе из фильма Movy.\",\"what_en\":\"Movy: an ad for another site no longer plays instead of the movie.\\nMyKadri: movies with Georgian audio play again.\\nKinovod: many movies now have 1080p in “Quality”, and subtitles load again for some of them.\\nAndroid 7: the app no longer crashes when you leave a Movy movie.\",\"apk\":\"https://github.com/gamahacka/filmmov/releases/download/v5.0-670/filmmov.apk\",\"sha256\":\"c8f9e5b2463c01cd56603290f67271fa867b2616b1c50aef7d4646c975de9534\",\"hosts\":{\"kinovod\":\"https://kinovod.pro\",\"gemovie\":\"https://g.movie\",\"rezka\":\"https://rezka.ag\",\"filmix\":\"http://filmixapp.cyou/api/v2\",\"jacred\":\"https://jr.maxvol.pro https://jac-red.ru\",\"tmdb\":\"https://tmdb.dexsper.ru https://film-mov-catalog.pages.dev\",\"cdnvh\":\"off\"},\"mirrors\":[\"https://raw.githubusercontent.com/gamahacka/filmmov/main/latest.json\",\"https://film-mov.pages.dev/latest.json\",\"https://t.me/s/filmmov_app/21\"],\"at\":1798829642}",
+  "sig": "MEQCIAfGYTZ4DIiTRKCa/V4qD0lzZMv2Fw5Z1Sj+dOzikm7+AiAVO64YbI82uhwDMk9Q9Ii0RKIzQ6Tnz2l8a+XnjXicWg=="
 }
